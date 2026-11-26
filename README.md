@@ -24,6 +24,7 @@ Independent sites agree on the most informative features of high-dimensional, no
 
 | Project | What it is |
 | --- | --- |
+| [**Hora**](https://apps.apple.com/app/hora-honest-timers/id6836967851) | ADHD-friendly focus timer for iPhone and iPad, **published on the App Store**. No server; insights learned on the device. [Source](https://github.com/christofilojohn/hora-app) · [Site](https://horaapp.pages.dev). Swift · SwiftUI · SwiftData |
 | [**winapfs**](https://github.com/christofilojohn/winapfs) | Mac (APFS) disks on Windows as drive letters: Linux's APFS driver in user mode over WinFsp. C++ |
 | [**MacPercept**](https://github.com/christofilojohn/MacPercept) | Menu bar app running on-device computer vision models on macOS. Swift · CoreML |
 | [**sumoMacGUI**](https://github.com/christofilojohn/sumoMacGUI) | Native macOS GUI for Eclipse SUMO traffic simulations. SwiftUI · Metal · TraCI |
